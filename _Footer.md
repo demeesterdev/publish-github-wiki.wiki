@@ -1,3 +1,1 @@
-this is a general footer
-
-with 2 lines
+this is a general footer not visible on the azure static website
