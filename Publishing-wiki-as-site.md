@@ -50,3 +50,8 @@ markdown_extensions:
   toc:
     permalink: True
 ```
+
+## static web app config
+
+static web app config is currently programmed in the github workflow.  
+it is possible to read it from this file as well. This is future work
