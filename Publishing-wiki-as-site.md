@@ -74,7 +74,7 @@ If you want to lock down your static web app, see [Lock down static web app](#lo
   "responseOverrides": {
     "401": {
       "statusCode": 302,
-      "redirect": "/login"
+      "redirect": "/login?post_login_redirect_uri=.referrer"
     },
     "404": {
       "rewrite": "/",
@@ -85,7 +85,7 @@ If you want to lock down your static web app, see [Lock down static web app](#lo
     {
       "route": "/login",
       "allowedRoles": ["anonymous"],
-      "rewrite": "/.auth/login/github?post_login_redirect_uri=.referrer"
+      "rewrite": "/.auth/login/github"
     },    
     {
       "route": "/.auth/*",
