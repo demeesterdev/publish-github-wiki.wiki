@@ -9,7 +9,7 @@ you can only view this page after logging in on github.
 see the [static web app config](https://github.com/demeesterdev/publish-github-wiki/wiki/Publishing-wiki-as-site#static-web-app-config) for more information
 
 if you want to logout use this link:  
-[LOGOUT](https://example-published-github-wiki.demeester.app/.auth/logout)
+[LOGOUT](https://example-published-github-wiki.demeester.app/.auth/logout?post_logout_redirect_uri=https%3A%2F%2Fexample-published-github-wiki.demeester.app%2F.auth%2Fpurge%2Fgithub)
 
 To prevent the platform from providing personally identifying information information on future requests to this app, submit a request to the following URL:  
 [PURGE identifying information to this app](https://example-published-github-wiki.demeester.app/.auth/purge/github)
