@@ -1,10 +1,7 @@
-<!-- publish="false" -->
+<!-- doNotPublish -->
 
 # welcome
 
-this is the homepage
+this is the homepage for this wiki. this wiki is also published to <https://example-published-github-wiki.demeester.app/> for accesability.
 
-it contains the image of an home:
-
-![scott-webb-1ddol8rgUH8-unsplash (1)](https://user-images.githubusercontent.com/19817763/184142019-6d8e2ae3-50d8-44c1-a574-cb4ef266f6e8.jpg)
-e
+For information on the publishing process and configuration see [Publish wiki as site](Publishing-wiki-as-site.md)
