@@ -11,7 +11,7 @@ see the [static web app config](https://github.com/demeesterdev/publish-github-w
 if you want to logout use this link:  
 [LOGOUT](/.auth/logout)
 
-To prevent the platform from providing personally identifying information information on future requests to this app, submit a request to the following URL:
+To prevent the platform from providing personally identifying information information on future requests to this app, submit a request to the following URL:  
 [PURGE identifying information to this app](/.auth/purge/github)
 
 To remove personally identifying information from the Azure Static Web Apps platform, and prevent the platform from providing this information on future requests, submit a request using this link:  
