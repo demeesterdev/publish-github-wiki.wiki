@@ -14,7 +14,8 @@ The workflow contains the following actions:
   - this codeblock can be found in this file under [mkdocs config](#mkdocs-config)
 - exclude all pages that shouldn't be published. 
   - pages containing `<!-- doNotPublish-->` are recognized as pages that should not be published. 
-- reads filenames, parse them to page title, write title to frontmatter.
+    this page has this tag as it is not needed when published.
+- reads filenames, parse them to page title, write title to [page meta-data](https://www.mkdocs.org/user-guide/writing-your-docs/#meta-data).
 - finds homepage filename from the config file by reading a config block tagged with `homepage`
   - this codeblock can be found in this file under [home page name](#home-page-name)
 - renames the homepage file to `index.md` to match mkdocs parsing.
