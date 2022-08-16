@@ -96,7 +96,7 @@ If you want to lock down your static web app, see [Lock down static web app](#lo
       "redirect": "/.auth/logout"
     },
     {
-      "route": "/shielded",
+      "route": "/shielded/*",
       "allowedRoles": ["authenticated"]
     }
   ]
