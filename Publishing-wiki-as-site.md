@@ -85,7 +85,7 @@ If you want to lock down your static web app, see [Lock down static web app](#lo
     {
       "route": "/login",
       "allowedRoles": ["anonymous"],
-      "rewrite": "/.auth/login/github"
+      "rewrite": "/.auth/login/github?post_login_redirect_uri=.referrer"
     },    
     {
       "route": "/.auth/*",
