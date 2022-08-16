@@ -4,7 +4,7 @@ With this page you are welcomed to the published wiki.
 
 This pages shows you around the published documentation.
 
-It contains a link to [an extra page](This-is-an-extra-page.md). And it links to a page [saying hi](hi-there.md)
+It contains a link to [an extra page](This-is-an-extra-page). And it links to a page [saying hi](hi-there)
 
 as it is a homepage it should containe an image of a home shouldn't it?
 
